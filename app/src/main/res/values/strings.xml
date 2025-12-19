@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SOAPCompteApp</string>
+    <string name="add_account">Ajouter</string>
+    <string name="new_account">Nouveau compte</string>
+    <string name="delete_account">Supprimer le compte</string>
+    <string name="confirm_delete">Voulez-vous vraiment supprimer ce compte ?</string>
+    <string name="delete">Supprimer</string>
+    <string name="cancel">Annuler</string>
+    <string name="add">Ajouter</string>
+    <string name="balance">Solde</string>
+    <string name="current">COURANT</string>
+    <string name="savings">EPARGNE</string>
+    <string name="account_number">Compte Numéro</string>
+    <string name="dh">DH</string>
+    <string name="edit">Modifier</string>
+    <string name="creation_date">01/01/2023</string>
+    <string name="account_added">Compte ajouté.</string>
+    <string name="account_deleted">Compte supprimé.</string>
+    <string name="addition_error">Erreur lors de l\'ajout.</string>
+    <string name="deletion_error">Erreur lors de la suppression.</string>
+    <string name="no_accounts_found">Aucun compte trouvé.</string>
+    <string name="network_error">Erreur: </string>
+</resources>
